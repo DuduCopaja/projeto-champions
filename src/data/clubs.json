@@ -1,0 +1,22 @@
+[
+  { "id": 1, "name": "Real Madrid" },
+  { "id": 2, "name": "Barcelona" },
+  { "id": 3, "name": "Manchester City" },
+  { "id": 4, "name": "Bayern de Munique" },
+  { "id": 5, "name": "Liverpool" },
+  { "id": 6, "name": "Paris Saint-Germain" },
+  { "id": 7, "name": "Chelsea" },
+  { "id": 8, "name": "Arsenal" },
+  { "id": 9, "name": "Manchester United" },
+  { "id": 10, "name": "Atlético de Madrid" },
+  { "id": 11, "name": "Borussia Dortmund" },
+  { "id": 12, "name": "Inter de Milão" },
+  { "id": 13, "name": "Milan" },
+  { "id": 14, "name": "Napoli" },
+  { "id": 15, "name": "Benfica" },
+  { "id": 16, "name": "Porto" },
+  { "id": 17, "name": "Sporting" },
+  { "id": 18, "name": "RB Leipzig" },
+  { "id": 19, "name": "Sevilla" },
+  { "id": 20, "name": "Ajax" }
+]
